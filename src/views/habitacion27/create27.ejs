@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Habitación</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Gestión de Habitaciones</h1>
+        <nav>
+            <a href="/habitacion27">Ver Habitaciones</a>
+            <a href="/habitacion27/create">Agregar Nueva Habitación</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Crear nueva habitación</h2>
+        <% if (error) { %>
+            <p style="color: red;"><%= error %></p>
+        <% } %>
+        <form action="/habitacion27" method="POST">
+            <label for="noHabitacion">Número de habitación:</label>
+            <input type="number" name="noHabitacion" required min="1">
+            <button type="submit">Guardar</button>
+        </form>
+        <a href="/habitacion27">Volver a la lista</a>
+    </main>
+    <footer>
+        <p>&copy; 2025 - UMG Ingeniería en Sistemas - IV Ciclo - Segundo Parcial - Gestión de Hotel</p>
+    </footer>
+</body>
+</html>

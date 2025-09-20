@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Habitaciones</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Gestión de Habitaciones</h1>
+        <nav>
+            <a href="/habitacion27">Ver Habitaciones</a>
+            <a href="/habitacion27/create">Agregar Nueva Habitación</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Lista de Habitaciones</h2>
+        <ul>
+            <% habitaciones.forEach(habitacion => { %>
+                <li><a href="/habitacion27/<%= habitacion.id %>">Habitación <%= habitacion.noHabitacion %></a></li>
+            <% }) %>
+        </ul>
+        <a href="/habitacion27/create">Agregar nueva habitación</a>
+    </main>
+    <footer>
+        <p>&copy; 2025 - UMG Ingeniería en Sistemas - IV Ciclo - Segundo Parcial - Gestión de Hotel</p>
+    </footer>
+</body>
+</html>
